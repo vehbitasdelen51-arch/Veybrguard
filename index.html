@@ -1,0 +1,23 @@
+VHBGuard | Cyber Security html, body { margin: 0; padding: 0; height: 100%; background: black; color: #0f0; font-family: "Courier New", monospace; overflow: hidden; } header { text-align: center; padding: 20px; font-size: 28px; border-bottom: 2px solid #0f0; text-shadow: 0 0 5px #0f0; } .container { position: relative; z-index: 2; max-width: 600px; margin: 50px auto; background: rgba(0,0,0,0.8); padding: 30px; border: 1px solid #0f0; border-radius: 8px; box-shadow: 0 0 20px #0f0; animation: glow 2s infinite alternate; } @keyframes glow { from { box-shadow: 0 0 10px #0f0; } to { box-shadow: 0 0 25px #0f0; } } h1, p { text-align: center; } label { display: block; margin-top: 15px; font-weight: bold; } input { width: 100%; padding: 10px; background: #000; border: 1px solid #0f0; color: #0f0; border-radius: 5px; margin-top: 5px; text-shadow: 0 0 5px #0f0; } button { margin-top: 20px; width: 100%; padding: 12px; background: #0f0; color: #000; font-weight: bold; border: none; border-radius: 5px; cursor: pointer; box-shadow: 0 0 10px #0f0; transition: 0.3s; } button:hover { background: #5f5; box-shadow: 0 0 20px #0f0; } .info { margin-top: 30px; font-size: 16px; line-height: 1.5; color: #9f9; animation: fadeIn 2s ease-in-out; } @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } } canvas { position: fixed; top: 0; left: 0; z-index: 1; } 🛡️ VHBGuard | Cyber Security 
+
+Admin Girişi
+
+Kullanıcı Adı Şifre Giriş Yap 
+
+VHBGuard Admin Paneli
+
+✔ Giriş başarılı.
+
+Siber Güvenlik Bilgileri:
+
+🕵️‍♂️ Şifrelerinizi asla açıkta saklamayın.
+
+💻 Güçlü parolalar kullanın (harf + rakam + özel karakter).
+
+🌐 VPN kullanarak bağlantınızı güvenli hale getirin.
+
+🛡️ 2FA (iki adımlı doğrulama) aktif edin.
+
+📡 Phishing linklerine dikkat edin.
+
+function login() { let user = document.getElementById("username").value; let pass = document.getElementById("password").value; if(user === "admin" && pass === "1234") { alert("✔ Admin Paneline giriş başarılı! Hoşgeldin " + user); document.getElementById("login-box").style.display = "none"; document.getElementById("panel").style.display = "block"; } else { alert("❌ Hatalı giriş!"); } } // Matrix efekt const canvas = document.getElementById('matrix'); const ctx = canvas.getContext('2d'); canvas.width = window.innerWidth; canvas.height = window.innerHeight; const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789@#$%^&*()*&^%"; const fontSize = 16; const columns = canvas.width / fontSize; const drops = []; for(let x = 0; x < columns; x++) drops[x] = canvas.height; function draw() { ctx.fillStyle = "rgba(0, 0, 0, 0.05)"; ctx.fillRect(0, 0, canvas.width, canvas.height); ctx.fillStyle = "#0f0"; ctx.font = fontSize + "px monospace"; for(let i = 0; i < drops.length; i++) { const text = letters[Math.floor(Math.random() * letters.length)]; ctx.fillText(text, i * fontSize, drops[i] * fontSize); if(drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0; drops[i]++; } } setInterval(draw, 50); window.addEventListener('resize', () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; });
